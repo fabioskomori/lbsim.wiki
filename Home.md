@@ -5,24 +5,23 @@ The source code is now open and we hope the contribution of the community in ord
 The project is built using the [Qt framework](http://qt-project.org), supporting versions 4 and 5. The source code is organized according to the following instructions:
 
 * **model**: classes for the simulation using LBM
-  * **inputoutput**
-  * **latticeboltzmann**
-    * **latticeboltzmann/boundary**
-    * **latticeboltzmann/deposition**
-    * **latticeboltzmann/extra**
-    * **latticeboltzmann/force**
-    * **latticeboltzmann/interpolation**
-    * **latticeboltzmann/moving**
-    * **latticeboltzmann/multi**
-    * **latticeboltzmann/passivescalar**
-    * **latticeboltzmann/physical**
-    * **latticeboltzmann/shallow**
-    * **latticeboltzmann/streamline**
-    * **latticeboltzmann/thermal**
-  * **listener**
-  * **math**
-  * **util**
-* **qwt**: source code of the [Qwt project](http://qwt.sourceforge.net)
+  * **inputoutput**: deals with the process of load and save simulation data
+  * **latticeboltzmann**: core of the project. LBGrid: class that models a grid of cells. BaseCell: base class of all cells
+    * **latticeboltzmann/boundary**: classes for the boundary conditions
+    * **latticeboltzmann/deposition**: test for simulation of deposition
+    * **latticeboltzmann/extra**: implementation of tracer particles
+    * **latticeboltzmann/force**: treatment of additional forces
+    * **latticeboltzmann/interpolation**: test for resolving interpolation problems
+    * **latticeboltzmann/moving**: implementation of moving walls (not fully tested)
+    * **latticeboltzmann/multi**: package for multicomponent simulations
+    * **latticeboltzmann/passivescalar**: implementation of the passive scalar approach
+    * **latticeboltzmann/physical**: classes for dealing with physical values
+    * **latticeboltzmann/shallow**: shallow water model
+    * **latticeboltzmann/streamline**: implementation for the generation of streamlines
+    * **latticeboltzmann/thermal**: thermal coupling
+  * **math**: a few classes for math manipulation
+  * **util**: utility classes
+* **qwt**: source code of the [Qwt project](http://qwt.sourceforge.net), used for creating charts
 * **view**: classes related to the user interface (main window and dialog boxes)
-  * **painter**
-  * **util**
+  * **painter**: renders the results of the simulation, using OpenGL
+  * **util**: utility classes

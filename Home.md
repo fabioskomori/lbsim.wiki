@@ -1,1 +1,3 @@
-Welcome to the lbsim wiki!
+The LBSim is an open source project for the simulation of fluid dynamics problems using the lattice Boltzmann method. It has many applications, including multiphase flows, thermal coupling, microfluidics, among others. This software has been developed by Fabio Sussumu Komori (from the Laboratory of Microelectronics - University of Sao Paulo), under the supervision of Prof. Marcelo N. P. Carreño.
+
+The source code is now open and we hope the contribution of the community in order to improve the program. The developed software has already a series of interesting applications and features, which can be used by many researchers around the world.

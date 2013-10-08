@@ -7,13 +7,22 @@ The project is built using the [Qt framework](http://qt-project.org), supporting
 * **model**: classes for the simulation using LBM
   * **inputoutput**
   * **latticeboltzmann**
+    * **latticeboltzmann/boundary**
+    * **latticeboltzmann/deposition**
+    * **latticeboltzmann/extra**
+    * **latticeboltzmann/force**
+    * **latticeboltzmann/interpolation**
+    * **latticeboltzmann/moving**
+    * **latticeboltzmann/multi**
+    * **latticeboltzmann/passivescalar**
+    * **latticeboltzmann/physical**
+    * **latticeboltzmann/shallow**
+    * **latticeboltzmann/streamline**
+    * **latticeboltzmann/thermal**
   * **listener**
   * **math**
   * **util**
 * **qwt**: source code of the [Qwt project](http://qwt.sourceforge.net)
 * **view**: classes related to the user interface (main window and dialog boxes)
-  * **command**: deprecated
   * **painter**
-  * **parameter**: deprecated
-  * **regression**: deprecated
   * **util**

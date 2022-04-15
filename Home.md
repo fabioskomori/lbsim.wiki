@@ -25,3 +25,5 @@ The project is built using the [Qt framework](http://qt-project.org), supporting
 * **view**: classes related to the user interface (main window and dialog boxes)
   * **painter**: renders the results of the simulation, using OpenGL
   * **util**: utility classes
+
+More info can be obtained at the site: [http://nds.lme.usp.br/lbsim](http://nds.lme.usp.br/lbsim)
